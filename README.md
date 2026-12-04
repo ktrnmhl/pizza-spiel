@@ -12,6 +12,8 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 - Mozzarella, Salami, Schinken, Thunfisch, Sardellen, Muscheln, Oliven, Spinat, Basilikum: einzeln auf die Pizza ziehen; zum Entfernen wieder runterziehen
 - Pilz, Paprika und Zwiebel: aufs Brett ziehen, dreimal mit dem Finger durchwischen (schneiden), Scheiben auf die Pizza ziehen
 - Ofen (oben rechts): backen
+- Pizzaroller (erscheint nach dem Backen): auf die Pizza ziehen und quer drüberwischen, das schneidet Stücke
+- Teller (erscheint nach dem ersten Schnitt): servieren, ein Gast isst die Pizza Stück für Stück, danach gibt es einen neuen Teig
 - Neue Pizza (oben links): antippen
 
 ## Aufbau
