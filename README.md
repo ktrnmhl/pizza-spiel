@@ -12,7 +12,7 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 - Mozzarella, Salami, Schinken, Thunfisch, Sardellen, Muscheln, Oliven, Spinat, Basilikum: einzeln auf die Pizza ziehen; zum Entfernen wieder runterziehen
 - Pilz, Paprika und Zwiebel: aufs Brett ziehen, dreimal mit dem Finger durchwischen (schneiden), Scheiben auf die Pizza ziehen
 - Ofen (oben rechts): backen
-- Nach dem Backen kann nicht mehr belegt werden. Der Pizzaroller liegt neben der Pizza: einfach über die Pizza wischen, jeder Wischer ist ein Schnitt durch die Mitte
+- Nach dem Backen kann nicht mehr belegt werden. Der Pizzaroller liegt neben der Pizza: einfach über die Pizza wischen, ein Wischer schneidet sie in acht Stücke
 - Teller (erscheint nach dem ersten Schnitt): servieren, ein Gast isst die Pizza Stück für Stück, dann fragt das Spiel „Nochmal?“
 - Neue Pizza (oben links): antippen
 
