@@ -18,7 +18,13 @@ APP = """<meta charset="utf-8">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">"""
 
 SW = """<script>
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) {
+  const hadSW = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+  // Kommt eine neue Fassung an, einmal neu laden
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
+}
 </script>
 </body>"""
 
