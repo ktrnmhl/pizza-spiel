@@ -9,10 +9,10 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 ## So wird gespielt
 - Tomatensauce: Schüssel auf den Teig ziehen und mit dem Finger verstreichen
 - Käse und Mais: über die Pizza wischen, dann wird gestreut
-- Salami, Oliven, Basilikum: einzeln auf die Pizza ziehen; zum Entfernen wieder runterziehen
-- Pilz und Paprika: aufs Brett ziehen, dreimal mit dem Finger durchwischen (schneiden), Scheiben auf die Pizza ziehen
+- Mozzarella, Salami, Schinken, Thunfisch, Sardellen, Muscheln, Oliven, Spinat, Basilikum: einzeln auf die Pizza ziehen; zum Entfernen wieder runterziehen
+- Pilz, Paprika und Zwiebel: aufs Brett ziehen, dreimal mit dem Finger durchwischen (schneiden), Scheiben auf die Pizza ziehen
 - Ofen (oben rechts): backen
-- Neue Pizza (oben links): gedrückt halten
+- Neue Pizza (oben links): antippen
 
 ## Aufbau
 - `pizza-spiel.html`: das Spiel (Quelle)

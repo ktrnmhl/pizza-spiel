@@ -1,6 +1,6 @@
 // Offline-Speicher: legt das Spiel beim ersten Öffnen im Tablet ab.
 // Bei jeder neuen Version VERSION hochzählen, damit das iPad die neue Fassung holt.
-const VERSION = 'pizza-spiel-v1';
+const VERSION = 'pizza-spiel-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
