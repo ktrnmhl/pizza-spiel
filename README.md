@@ -22,4 +22,4 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 - `docs/`: was GitHub Pages ausliefert (Seite, Manifest, Offline-Speicher `sw.js`, Icons)
 - `icon.svg`: Vorlage für die App-Icons
 
-Nach einer Änderung: `python3 build.py`, dann in `docs/sw.js` die `VERSION` hochzählen. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.
+Nach einer Änderung: in `docs/sw.js` die `VERSION` hochzählen, dann `python3 build.py`. Die Version steht klein unten in der Mitte des Spiels, so sieht man auf dem iPad, ob die neue Fassung angekommen ist. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.

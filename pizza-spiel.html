@@ -34,7 +34,9 @@ function tone(f,d,type='sine',v=.2,sl=1,delay=0){if(!AC)return;try{const t=AC.cu
 function noise(d,v=.3,f=2000){if(!AC)return;try{const n=Math.floor(AC.sampleRate*d),b=AC.createBuffer(1,n,AC.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*(1-i/n);const s=AC.createBufferSource(),fl=AC.createBiquadFilter(),g=AC.createGain();s.buffer=b;fl.type='bandpass';fl.frequency.value=f;g.gain.value=v;s.connect(fl);fl.connect(g);g.connect(AC.destination);s.start()}catch(e){}}
 const sPop=()=>tone(rnd(520,760),.13,'sine',.25,1.9);
 const sChop=()=>{noise(.09,.6,2600);tone(160,.07,'triangle',.15,.6)};
-const sSquish=()=>{const n=performance.now();if(n-lastSnd>110){lastSnd=n;noise(.07,.25,rnd(350,700))}};
+function soft(d,v,f){if(!AC)return;try{const n=Math.floor(AC.sampleRate*d),b=AC.createBuffer(1,n,AC.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/n)**2;const s=AC.createBufferSource(),fl=AC.createBiquadFilter(),g=AC.createGain();s.buffer=b;fl.type='lowpass';fl.frequency.value=f;fl.Q.value=.3;g.gain.value=v;s.connect(fl);fl.connect(g);g.connect(AC.destination);s.start()}catch(e){}}
+const sSauce=()=>{const n=performance.now();if(n-lastSnd>220){lastSnd=n;soft(.25,.5,rnd(220,320));tone(rnd(120,150),.18,'sine',.05,.75)}};
+const sCheese=()=>{const n=performance.now();if(n-lastSnd>150){lastSnd=n;soft(.14,.18,rnd(1400,2000))}};
 const sFan=()=>[523,659,784,1046].forEach((f,i)=>tone(f,.25,'triangle',.2,1,i*.12));
 
 /* ---------- Zeichen-Helfer ---------- */
@@ -218,6 +220,7 @@ function drawBg(){
  const ph=Math.max(60,H/7);for(let y=0,i=0;y<L.strip;y+=ph,i++){c.fillStyle=['#e9b273','#e3a967','#ecb97d'][i%3];c.fillRect(0,y,W,ph);
   c.strokeStyle='#b97a3e';c.lineWidth=3;c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke();
   c.strokeStyle='rgba(160,95,40,.25)';c.lineWidth=2;for(let k=0;k<3;k++){const yy=y+ph*(.25+k*.25);c.beginPath();c.moveTo(0,yy);for(let x=0;x<=W;x+=60)c.lineTo(x,yy+Math.sin(x*.01+i+k)*4);c.stroke()}}
+ c.font='12px system-ui,sans-serif';c.fillStyle='rgba(90,50,20,.35)';c.textAlign='center';c.fillText('__VER__'.replace(/^pizza-spiel-/,''),W/2,L.strip-6);
  const sy=L.strip,q=24;c.fillStyle='#fffaf0';c.fillRect(0,sy,W,H-sy);c.fillStyle='rgba(230,50,45,.5)';
  for(let x=0;x<W;x+=q*2)c.fillRect(x,sy,q,H-sy);for(let y=sy;y<H;y+=q*2)c.fillRect(0,y,W,q);
  c.fillStyle='rgba(80,30,0,.25)';c.fillRect(0,sy,W,6);c.fillStyle=OL;c.fillRect(0,sy-2,W,3);
@@ -391,7 +394,7 @@ function brush(p){
  else if(drag.t==='cheese')paintCheese(drag.last||l,l);
  else{const d=drag.last?Math.hypot(l.u-drag.last.u,l.v-drag.last.v):1;drag.acc+=d;
   if(drag.acc>.1){drag.acc=0;for(let i=0;i<2;i++)addTop('corn',l.u+rnd(-.06,.06),l.v+rnd(-.06,.06),rnd(0,TAU),0);tone(rnd(900,1300),.05,'sine',.08,1.4)}}
- drag.last=l;dirty=true;if(drag.t!=='corn')sSquish()}
+ drag.last=l;dirty=true;if(drag.t==='sauce')sSauce();else if(drag.t==='cheese')sCheese()}
 window.addEventListener('pointermove',e=>{
  if(e.pointerId!==act)return;const p=P(e),now=performance.now();
  if(drag){drag.x=p.x;drag.y=p.y;if(drag.k==='brush')brush(p);
