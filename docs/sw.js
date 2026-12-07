@@ -1,6 +1,6 @@
 // Offline-Speicher: legt das Spiel beim ersten Öffnen im Tablet ab.
 // Bei jeder neuen Version VERSION hochzählen, damit das iPad die neue Fassung holt.
-const VERSION = 'pizza-spiel-v11';
+const VERSION = 'pizza-spiel-v12';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
 
 // cache: 'reload' umgeht den Browser-Zwischenspeicher, damit wirklich die neue Fassung gespeichert wird
@@ -20,6 +20,8 @@ self.addEventListener('activate', e => {
 
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
+  // Das Kuchen-Spiel unter kuchen/ hat seinen eigenen Offline-Speicher
+  if (new URL(e.request.url).pathname.includes('/kuchen/')) return;
   // Die Spielseite selbst: erst aus dem Netz (damit Änderungen sofort ankommen), offline aus dem Speicher
   if (e.request.mode === 'navigate') {
     e.respondWith(

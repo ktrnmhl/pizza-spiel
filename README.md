@@ -16,10 +16,22 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 - Teller (erscheint nach dem ersten Schnitt): servieren, ein Gast isst die Pizza Stück für Stück und trinkt sein Wasser, dann fragt das Spiel „Nochmal?“
 - Neue Pizza (oben links): antippen
 
+## Kuchen backen (zweites Spiel)
+
+**Spielen:** https://ktrnmhl.github.io/pizza-spiel/kuchen/
+
+T-Rex und Brachiosaurus backen einen Kuchen, danach feiert der Velociraptor Geburtstag.
+- Zutaten (Mehl, Zucker, Ei, Butter, Milch, Schokolade, Erdbeeren, Blaubeeren) nach oben ziehen: die Dinos tun sie in die Schüssel
+- Mit dem Finger in der Schüssel rühren, bis alles verrührt ist
+- Ofen (oben rechts): Teig kommt in die Form und in den Ofen
+- Kuchen verzieren: Guss und Streusel darüberwischen, Kerzen, Obst, Sahne und Schokolinsen einzeln aufsetzen
+- Partyhut (oben rechts): Geburtstagsfeier, Kerzen auspusten, alle essen den Kuchen, dann „Nochmal?“
+
 ## Aufbau
-- `pizza-spiel.html`: das Spiel (Quelle)
+- `pizza-spiel.html`: das Pizza-Spiel (Quelle)
+- `kuchen/kuchen-spiel.html`, `kuchen/icon.svg`: das Kuchen-Spiel (Quelle) und sein Icon; ausgeliefert aus `docs/kuchen/`
 - `build.py`: baut daraus die Web-App in `docs/`
 - `docs/`: was GitHub Pages ausliefert (Seite, Manifest, Offline-Speicher `sw.js`, Icons)
 - `icon.svg`: Vorlage für die App-Icons
 
-Nach einer Änderung: in `docs/sw.js` die `VERSION` hochzählen, dann `python3 build.py`. Die Version steht klein unten in der Mitte des Spiels, so sieht man auf dem iPad, ob die neue Fassung angekommen ist. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.
+Nach einer Änderung: in `docs/sw.js` (Pizza) bzw. `docs/kuchen/sw.js` (Kuchen) die `VERSION` hochzählen, dann `python3 build.py`. Die Version steht klein unten in der Mitte des Spiels, so sieht man auf dem iPad, ob die neue Fassung angekommen ist. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.

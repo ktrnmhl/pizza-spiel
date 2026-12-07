@@ -229,7 +229,7 @@ function drawBg(){
  const ph=Math.max(60,H/7);for(let y=0,i=0;y<L.strip;y+=ph,i++){c.fillStyle=['#e9b273','#e3a967','#ecb97d'][i%3];c.fillRect(0,y,W,ph);
   c.strokeStyle='#b97a3e';c.lineWidth=3;c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke();
   c.strokeStyle='rgba(160,95,40,.25)';c.lineWidth=2;for(let k=0;k<3;k++){const yy=y+ph*(.25+k*.25);c.beginPath();c.moveTo(0,yy);for(let x=0;x<=W;x+=60)c.lineTo(x,yy+Math.sin(x*.01+i+k)*4);c.stroke()}}
- c.font='12px system-ui,sans-serif';c.fillStyle='rgba(90,50,20,.35)';c.textAlign='center';c.fillText('pizza-spiel-v11'.replace(/^pizza-spiel-/,''),W/2,L.strip-6);
+ c.font='12px system-ui,sans-serif';c.fillStyle='rgba(90,50,20,.35)';c.textAlign='center';c.fillText('pizza-spiel-v12'.replace(/^pizza-spiel-/,''),W/2,L.strip-6);
  const sy=L.strip,q=24;c.fillStyle='#fffaf0';c.fillRect(0,sy,W,H-sy);c.fillStyle='rgba(230,50,45,.5)';
  for(let x=0;x<W;x+=q*2)c.fillRect(x,sy,q,H-sy);for(let y=sy;y<H;y+=q*2)c.fillRect(0,y,W,q);
  c.fillStyle='rgba(80,30,0,.25)';c.fillRect(0,sy,W,6);c.fillStyle=OL;c.fillRect(0,sy-2,W,3);

@@ -1,13 +1,12 @@
-"""Baut aus pizza-spiel.html die iPad-Web-App in docs/index.html.
+"""Baut die iPad-Web-Apps:
+pizza-spiel.html -> docs/index.html, kuchen/kuchen-spiel.html -> docs/kuchen/index.html.
 
-Aufruf: erst in docs/sw.js die VERSION hochzählen, dann python3 build.py.
+Aufruf: erst in docs/sw.js bzw. docs/kuchen/sw.js die VERSION hochzählen, dann python3 build.py.
 Die Versionsnummer steht klein unten in der Mitte des Spiels.
 """
 from pathlib import Path
 
 here = Path(__file__).parent
-src = (here / "pizza-spiel.html").read_text(encoding="utf-8")
-
 APP = """<meta charset="utf-8">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -28,9 +27,18 @@ if ('serviceWorker' in navigator) {
 </script>
 </body>"""
 
-assert src.count('<meta charset="utf-8">') == 1 and src.count("</body>") == 1
 import re
-ver = re.search(r"VERSION = '([^']+)'", (here / "docs" / "sw.js").read_text(encoding="utf-8")).group(1)
-page = src.replace("__VER__", ver).replace('<meta charset="utf-8">', APP).replace("</body>", SW)
-(here / "docs" / "index.html").write_text(page, encoding="utf-8")
-print("docs/index.html geschrieben")
+
+
+def build(src_path, out_dir, title, theme):
+    src = src_path.read_text(encoding="utf-8")
+    app = APP.replace("Pizza backen", title).replace("#ff8c42", theme)
+    assert src.count('<meta charset="utf-8">') == 1 and src.count("</body>") == 1
+    ver = re.search(r"VERSION = '([^']+)'", (out_dir / "sw.js").read_text(encoding="utf-8")).group(1)
+    page = src.replace("__VER__", ver).replace('<meta charset="utf-8">', app).replace("</body>", SW)
+    (out_dir / "index.html").write_text(page, encoding="utf-8")
+    print(f"{out_dir.relative_to(here)}/index.html geschrieben ({ver})")
+
+
+build(here / "pizza-spiel.html", here / "docs", "Pizza backen", "#ff8c42")
+build(here / "kuchen" / "kuchen-spiel.html", here / "docs" / "kuchen", "Kuchen backen", "#ff8fb8")
