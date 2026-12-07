@@ -20,7 +20,7 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 
 **Spielen:** https://ktrnmhl.github.io/pizza-spiel/kuchen/
 
-T-Rex, Brachiosaurus, Stegosaurus und Triceratops backen einen Kuchen, danach feiert der Velociraptor Geburtstag.
+T-Rex, Brachiosaurus, Stegosaurus, Triceratops und Ankylosaurus backen einen Kuchen, danach feiert der Velociraptor Geburtstag.
 - Zutaten (Mehl, Zucker, Ei, Butter, Milch, Honig, Schokolade, Erdbeeren, Blaubeeren, Banane, Karotte, Nüsse) nach oben ziehen: die Dinos tun sie in die Schüssel
 - Mit dem Finger in der Schüssel rühren, bis alles verrührt ist
 - Ofen (oben rechts): Teig kommt in die Form und in den Ofen
