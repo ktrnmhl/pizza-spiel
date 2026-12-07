@@ -20,12 +20,12 @@ Aufs iPad: Link in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 
 **Spielen:** https://ktrnmhl.github.io/pizza-spiel/kuchen/
 
-T-Rex und Brachiosaurus backen einen Kuchen, danach feiert der Velociraptor Geburtstag.
-- Zutaten (Mehl, Zucker, Ei, Butter, Milch, Schokolade, Erdbeeren, Blaubeeren) nach oben ziehen: die Dinos tun sie in die Schüssel
+T-Rex, Brachiosaurus, Stegosaurus und Triceratops backen einen Kuchen, danach feiert der Velociraptor Geburtstag.
+- Zutaten (Mehl, Zucker, Ei, Butter, Milch, Honig, Schokolade, Erdbeeren, Blaubeeren, Banane, Karotte, Nüsse) nach oben ziehen: die Dinos tun sie in die Schüssel
 - Mit dem Finger in der Schüssel rühren, bis alles verrührt ist
 - Ofen (oben rechts): Teig kommt in die Form und in den Ofen
-- Kuchen verzieren: Guss und Streusel darüberwischen, Kerzen, Obst, Sahne und Schokolinsen einzeln aufsetzen
-- Partyhut (oben rechts): Geburtstagsfeier, Kerzen auspusten, alle essen den Kuchen, dann „Nochmal?“
+- Kuchen verzieren: rosa, Schoko- oder blauen Guss und Streusel darüberwischen; Kerzen, Erdbeeren, Kirschen, Blaubeeren, Sahne, Schokolinsen, Gummibärchen und Zuckerherzen einzeln aufsetzen
+- Partyhut (oben rechts): Geburtstagsfeier, Kerzen auspusten, der Kuchen wird in acht Stücke geschnitten, alle essen mit, dann „Nochmal?“
 
 ## Aufbau
 - `pizza-spiel.html`: das Pizza-Spiel (Quelle)
