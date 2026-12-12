@@ -1,7 +1,8 @@
 """Baut die iPad-Web-Apps:
-pizza-spiel.html -> docs/index.html, kuchen/kuchen-spiel.html -> docs/kuchen/index.html.
+pizza-spiel.html -> docs/index.html, kuchen/kuchen-spiel.html -> docs/kuchen/index.html,
+geschenke/geschenke-spiel.html -> docs/geschenke/index.html.
 
-Aufruf: erst in docs/sw.js bzw. docs/kuchen/sw.js die VERSION hochzählen, dann python3 build.py.
+Aufruf: erst in docs/sw.js, docs/kuchen/sw.js bzw. docs/geschenke/sw.js die VERSION hochzählen, dann python3 build.py.
 Die Versionsnummer steht klein unten in der Mitte des Spiels.
 """
 from pathlib import Path
@@ -42,3 +43,4 @@ def build(src_path, out_dir, title, theme):
 
 build(here / "pizza-spiel.html", here / "docs", "Pizza backen", "#ff8c42")
 build(here / "kuchen" / "kuchen-spiel.html", here / "docs" / "kuchen", "Kuchen backen", "#ff8fb8")
+build(here / "geschenke" / "geschenke-spiel.html", here / "docs" / "geschenke", "Geschenke", "#4d8ff7")

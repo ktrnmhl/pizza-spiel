@@ -27,11 +27,24 @@ T-Rex, Brachiosaurus, Stegosaurus, Triceratops, Ankylosaurus und ein roter Koch-
 - Kuchen verzieren: rosa, Schoko- oder blauen Guss und Streusel darüberwischen; Kerzen, Erdbeeren, Kirschen, Blaubeeren, Sahne, Schokolinsen, Gummibärchen und Zuckerherzen einzeln aufsetzen
 - Partyhut (oben rechts): Geburtstagsfeier, Kerzen auspusten, der Kuchen wird in acht Stücke geschnitten, alle essen mit, dann „Nochmal?“
 
+## Geschenke für den T-Rex (drittes Spiel)
+
+**Spielen:** https://ktrnmhl.github.io/pizza-spiel/geschenke/
+
+Der T-Rex hat in Deutschland Geburtstag. Brachiosaurus, Triceratops, Stegosaurus und Ankylosaurus fliegen zu ihm.
+- Möhrentorte: die vier Möhren antippen, sie fliegen in die Schüssel, dann ist die Torte fertig
+- Koffer: jeden Koffer antippen, Kleider und Partyhut fliegen hinein und er klappt zu
+- Flug: die Dinos fliegen übers Meer nach Deutschland, der T-Rex wartet am Flughafen (Flugzeug antippen: es wackelt)
+- Sortieren: Geschenke fahren auf dem Förderband vorbei; jedes in die Kiste mit der gleichen Farbe ziehen (rot, blau, gelb, grün). Falsche Kiste: sie wackelt und das Geschenk hüpft zurück
+- Auspacken: Geschenke antippen, sie gehen auf und eine Stimme sagt, was drin ist; danach Konfetti und „Nochmal?“
+- Pfeil (Intro-Szenen): weiter; Haus (oben links): von vorn
+
 ## Aufbau
 - `pizza-spiel.html`: das Pizza-Spiel (Quelle)
 - `kuchen/kuchen-spiel.html`, `kuchen/icon.svg`: das Kuchen-Spiel (Quelle) und sein Icon; ausgeliefert aus `docs/kuchen/`
+- `geschenke/geschenke-spiel.html`, `geschenke/icon.svg`: das Geschenke-Spiel (Quelle) und sein Icon; ausgeliefert aus `docs/geschenke/`
 - `build.py`: baut daraus die Web-App in `docs/`
 - `docs/`: was GitHub Pages ausliefert (Seite, Manifest, Offline-Speicher `sw.js`, Icons)
 - `icon.svg`: Vorlage für die App-Icons
 
-Nach einer Änderung: in `docs/sw.js` (Pizza) bzw. `docs/kuchen/sw.js` (Kuchen) die `VERSION` hochzählen, dann `python3 build.py`. Die Version steht klein unten in der Mitte des Spiels, so sieht man auf dem iPad, ob die neue Fassung angekommen ist. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.
+Nach einer Änderung: in `docs/sw.js` (Pizza) bzw. `docs/kuchen/sw.js` (Kuchen) bzw. `docs/geschenke/sw.js` (Geschenke) die `VERSION` hochzählen, dann `python3 build.py`. Die Version steht klein unten in der Mitte des Spiels, so sieht man auf dem iPad, ob die neue Fassung angekommen ist. Die Spielseite selbst lädt das iPad immer zuerst frisch aus dem Netz, nur offline kommt sie aus dem Speicher.
