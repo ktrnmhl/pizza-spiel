@@ -31,11 +31,11 @@ T-Rex, Brachiosaurus, Stegosaurus, Triceratops, Ankylosaurus und ein roter Koch-
 
 **Spielen:** https://ktrnmhl.github.io/pizza-spiel/geschenke/
 
-Der T-Rex hat in Deutschland Geburtstag. Brachiosaurus, Triceratops, Stegosaurus und Ankylosaurus fliegen zu ihm.
+Der T-Rex hat in Deutschland Geburtstag und bleibt zu Hause zum Schmücken. Brachiosaurus, Triceratops, Stegosaurus und Ankylosaurus reisen zu ihm.
 - Möhrentorte: die vier Möhren antippen, sie fliegen in die Schüssel, dann ist die Torte fertig
 - Koffer: jeden Koffer antippen, Kleider und Partyhut fliegen hinein und er klappt zu
-- Flug: die Dinos fliegen übers Meer nach Deutschland, der T-Rex wartet am Flughafen (Flugzeug antippen: es wackelt)
-- Sortieren: Geschenke fahren auf dem Förderband vorbei; jedes in die Kiste mit der gleichen Farbe ziehen (rot, blau, gelb, grün). Falsche Kiste: sie wackelt und das Geschenk hüpft zurück
+- Sortieren am Flughafen: Geschenke fahren auf dem Gepäckband in den Bauch vom Flugzeug; jedes in die Kiste mit der gleichen Farbe ziehen (rot, blau, gelb, grün). Falsche Kiste: sie wackelt und das Geschenk hüpft zurück. Danach werden die Kisten eingeladen
+- Reise: Flugzeug übers Meer, Schiff ans Ufer, Propellerflugzeug übers Land, Auto zum Haus vom T-Rex (Fahrzeug antippen: es hupt oder wackelt)
 - Auspacken: Geschenke antippen, sie gehen auf und eine Stimme sagt, was drin ist; danach Konfetti und „Nochmal?“
 - Pfeil (Intro-Szenen): weiter; Haus (oben links): von vorn
 
